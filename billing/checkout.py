@@ -33,5 +33,6 @@ def checkout(
         customer_id=customer_id,
         plan=plan,
         start_date=today,
+        promo_code=promo_code,
     )
     return CheckoutResult(subscription, total)
